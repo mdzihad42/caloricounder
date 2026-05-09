@@ -1,0 +1,33 @@
+{% extends 'master/base.html' %}
+
+{% block content %}
+  {% include 'master/message.html' %}
+  <div class="row mt-4">
+    <div class="col-md-4">
+      <div class="card">
+        <div class="card-header">Required Calorie</div>
+        <div class="card-body">
+          <p>{{req_calorie}} kcal</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <div class="card-header">Today Consumed</div>
+        <div class="card-body">
+          <p>{{today_consumed}} kcal</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <div class="card-header">Status</div>
+        <div class="card-body">
+          <p>{{status}}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+{% endblock %}
